@@ -1,0 +1,22 @@
+{
+  "id": "P05",
+  "version": 3,
+  "round": "R12",
+  "section": "Results 2",
+  "status": "approved",
+  "en": [
+    "The Pd/CeO2 catalyst reached 90% CO conversion at 150 °C, 40 °C below the Pd/Al2O3 reference (Fig. 2b).",
+    "Oxygen supplied by the CeO2 lattice therefore lowered the light-off window rather than the Pd dispersion, which was the same on both supports (Supplementary Fig. 5)."
+  ],
+  "ko": [
+    "Pd/CeO2 촉매는 150 °C에서 CO 전환율 90 %에 도달했고, 이는 Pd/Al2O3 기준 촉매보다 40 °C 낮은 온도다 (Fig. 2b).",
+    "따라서 light-off window를 낮춘 것은 Pd 분산도가 아니라 CeO2 격자가 공급한 산소였다. 분산도는 두 담체에서 같았다 (Supplementary Fig. 5)."
+  ],
+  "basis": [
+    "Fig. 2b; 'below the ... reference' 18 papers in domain corpus (illustrative)",
+    "claim sentence follows its evidence; dispersion control in SI"
+  ],
+  "changes": [
+    {"round": "R12", "sentence": 1, "from": "significantly outperformed", "to": "reached 90% CO conversion at 150 °C, 40 °C below", "why": "intensifier replaced by the comparison value it stood for"}
+  ]
+}

@@ -67,6 +67,22 @@ Use a skill on its own, or let the agent automate it.
   optional Tier-2 Crossref existence verification (calls paper-ref-hunter).
   Source never modified; annotated copy + Markdown/JSON report. 757-line
   engine `refcheck.py`. (python-docx, lxml)
+- **corpus-phrase-check** `skill` — Wording decisions from evidence, not
+  intuition. Builds a body-text corpus from **your own PDF library**
+  (folder, Zotero storage, or a path list / JSON catalog; optional DOI-prefix
+  filter for a Nature-family style corpus), then reports for each candidate
+  phrase or term how many papers use it plus real example sentences, places
+  sentence length as a corpus percentile, and guides term choice (literal
+  meaning, competing meanings, clashes). No corpus is shipped: article text
+  stays on your machine. (pymupdf)
+- **paper-sentence-loop** `skill` — Revise an existing draft, or draft from a
+  figure set, 1–2 paragraphs per round, sentence by sentence with English next
+  to a native-language (default Korean) rendering. "Feel" feedback is answered
+  with corpus counts, primary-source pages and earlier versions in a proposal
+  table; only the picked items are applied and versioned. 16 writing rules
+  (explicit subject/verb, no pronoun references, fixed term table,
+  claim–evidence pairs, no figure restatement, no defensive hedging) plus a
+  lint script `draft_lint.py`. Uses corpus-phrase-check.
 
 ### Data Analysis & Figures
 

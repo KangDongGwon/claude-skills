@@ -1,0 +1,7 @@
+{
+  "_comment": "Copy to config.json and point each path at a folder made by build_corpus.py. 'general' = high-tier papers across chemistry/materials (style reference). 'domain' = papers from your own field (term and verb-phrase reference).",
+  "corpora": [
+    {"name": "general", "path": "~/.claude/corpus/general"},
+    {"name": "domain",  "path": "~/.claude/corpus/domain"}
+  ]
+}

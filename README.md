@@ -59,6 +59,19 @@ Copy-Item agents\* "$HOME\.claude\agents\"
   인용·참고문헌 교차검증: phantom·orphan·번호 불일치·중복·multiloc 검출
   + Tier2 Crossref 실재 검증(paper-ref-hunter 호출). 원본 무수정, 주석
   사본 + md/JSON 리포트. 757줄 엔진 `refcheck.py`. (python-docx, lxml)
+- **corpus-phrase-check** `skill` — 표현·용어를 감이 아니라 문헌 근거로
+  고른다. **각자 가진 PDF 문헌**(폴더, Zotero storage, 경로 목록·JSON
+  카탈로그, DOI 접두어로 Nature 계열만 거르기 가능)으로 본문 코퍼스를
+  만든 뒤, 표현 후보마다 쓰는 논문 수와 실제 문장, 문장 길이의 코퍼스
+  백분위, 지칭어 선택표(직역 뜻·문헌의 다른 뜻·원고 내 충돌)를 낸다.
+  코퍼스 자체는 배포하지 않는다(논문 원문은 각자 PC에만). (pymupdf)
+- **paper-sentence-loop** `skill` — 기존 draft를 고치거나 figure set으로
+  새로 쓰기. 한 라운드에 1–2 단락씩, 문장마다 영문과 국문(기본값, 다른
+  언어 가능)을 나란히 둔다. "어색하다·길다" 같은 느낌 피드백은 코퍼스
+  빈도·1차 문헌 쪽·이전 버전으로 근거를 잰 뒤 제안 표로 보여 주고, 고른
+  항목만 적용해 버전으로 저장한다. 글쓰기 규칙 16개(주어·동사 명확,
+  대명사 지시 금지, 용어표 고정, 주장–근거 짝, figure 재서술 금지, 방어적
+  유보 금지)와 점검 스크립트 `draft_lint.py`를 포함한다. corpus-phrase-check 사용.
 
 ### 데이터 분석 · figure — Data Analysis & Figures
 

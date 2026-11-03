@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .DS_Store
 .venv/
+
+# local corpus config (paths are per-user)
+skills/corpus-phrase-check/config.json

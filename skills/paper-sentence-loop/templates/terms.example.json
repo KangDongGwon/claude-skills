@@ -1,0 +1,17 @@
+{
+  "_comment": "One term table per manuscript (single source of truth). 'use' = the only form allowed in text and figures. 'define_first' = the sentence that defines it at first use. 'avoid' = regular expressions for variants that must not appear. 'basis' = why this term (corpus counts, literal meaning, clash check).",
+  "terms": [
+    {
+      "use": "light-off window",
+      "define_first": "We define the light-off window as the temperature range in which CO conversion rises from 10% to 90%.",
+      "avoid": ["kinetic regime", "activation (zone|phase)", "ignition stage"],
+      "basis": "'kinetic regime' already means intrinsic-rate operation without transport limits; 'light-off' is the established term in the domain corpus and reads literally."
+    },
+    {
+      "use": "metal-to-support mass ratio",
+      "define_first": "",
+      "avoid": ["\\bloading ratio\\b", "\\bM/S ratio\\b"],
+      "basis": "The x axis measures a mass ratio; a shortened 'ratio' alone becomes ambiguous once a molar ratio also appears."
+    }
+  ]
+}
