@@ -1,0 +1,36 @@
+[
+  {
+    "id": "R1",
+    "date": "2026-01-12",
+    "feedback": ["Start with Results 2, P01"],
+    "done": ["3 paragraphs imported as v0", "term table seeded: 'light-off window' vs 'T50' vs 'ignition point' to decide"],
+    "status": "done",
+    "parts": ["P01"],
+    "blocks": [
+      {"t": "table", "title": "draft_lint map", "cols": ["Paragraph", "Flags", "Longest sentence"],
+       "rows": [["P01", "PRON · FIGTEXT · HEDGE", "34 words · p84"], ["P02", "PRON", "19 words · p40"]]}
+    ]
+  },
+  {
+    "id": "R2",
+    "date": "2026-01-12",
+    "feedback": ["S2 reads awkwardly, don't change yet"],
+    "done": ["2 proposals"],
+    "status": "done",
+    "parts": ["P01"],
+    "blocks": [
+      {"t": "table", "title": "Proposals", "cols": ["#", "Now", "Proposal", "What changed", "Basis"],
+       "rows": [["1", "It significantly outperformed", "Pd/Al_{2}O_{3} reached the same conversion only at 190 °C", "pronoun -> noun, intensifier -> comparison value", "Fig. 2b · 'only at' 23 papers (domain)"],
+                ["2", "as shown in Fig. 2b", "(delete; keep (Fig. 2b) at the end)", "figure restatement", "rule 10"]]}
+    ]
+  },
+  {
+    "id": "R3",
+    "date": "2026-01-12",
+    "feedback": ["apply 1 only"],
+    "done": ["P01 v1 saved"],
+    "status": "applied",
+    "parts": ["P01"],
+    "ask": ["P02 S2: replace 'This shows that' with a noun subject?"]
+  }
+]

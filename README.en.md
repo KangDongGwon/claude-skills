@@ -82,7 +82,11 @@ Use a skill on its own, or let the agent automate it.
   table; only the picked items are applied and versioned. 16 writing rules
   (explicit subject/verb, no pronoun references, fixed term table,
   claim–evidence pairs, no figure restatement, no defensive hedging) plus a
-  lint script `draft_lint.py`. Uses corpus-phrase-check.
+  lint script `draft_lint.py`. The author reads the text in one HTML hub that
+  is rebuilt every round (`build_hub.py`: review-now box, sentence tables,
+  proposal tables, whole-manuscript read-through, round log) and talks to
+  Claude in chat. `import_draft.py` splits an existing .docx/.md/.txt draft
+  into versioned paragraph files. Uses corpus-phrase-check.
 
 ### Data Analysis & Figures
 

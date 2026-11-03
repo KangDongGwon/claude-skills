@@ -71,7 +71,10 @@ Copy-Item agents\* "$HOME\.claude\agents\"
   빈도·1차 문헌 쪽·이전 버전으로 근거를 잰 뒤 제안 표로 보여 주고, 고른
   항목만 적용해 버전으로 저장한다. 글쓰기 규칙 16개(주어·동사 명확,
   대명사 지시 금지, 용어표 고정, 주장–근거 짝, figure 재서술 금지, 방어적
-  유보 금지)와 점검 스크립트 `draft_lint.py`를 포함한다. corpus-phrase-check 사용.
+  유보 금지)와 점검 스크립트 `draft_lint.py`를 포함한다. 글은 매 라운드 갱신되는
+  HTML 허브 한 페이지(`build_hub.py`: 지금 검토할 것 · 문장표 · 제안표 · 원고
+  전체 이어 읽기 · 라운드 기록)에서 읽고, Claude와는 채팅으로 주고받는다.
+  기존 draft는 `import_draft.py`로 단락별 v0 파일로 나눈다. corpus-phrase-check 사용.
 
 ### 데이터 분석 · figure — Data Analysis & Figures
 
