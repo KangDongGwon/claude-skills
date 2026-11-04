@@ -88,6 +88,14 @@ Use a skill on its own, or let the agent automate it.
   Claude in chat. `import_draft.py` splits an existing .docx/.md/.txt draft
   into versioned paragraph files. Uses corpus-phrase-check.
 
+  <details><summary>Hub example 1 · as first opened (earlier versions and rounds collapsed)</summary>
+  <img src="docs/images/paper-sentence-loop_hub_closed.png" alt="paper-sentence-loop hub, collapsed" width="100%">
+  </details>
+  <details><summary>Hub example 2 · all toggles expanded (earlier version · R1/R2 proposal tables · whole-manuscript read-through)</summary>
+  <img src="docs/images/paper-sentence-loop_hub_expanded.png" alt="paper-sentence-loop hub, expanded" width="100%">
+  </details>
+
+
 ### Data Analysis & Figures
 
 - **analysis-protocol** `skill` — An evidence gate for spectroscopic

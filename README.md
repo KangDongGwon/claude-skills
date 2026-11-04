@@ -76,6 +76,14 @@ Copy-Item agents\* "$HOME\.claude\agents\"
   전체 이어 읽기 · 라운드 기록)에서 읽고, Claude와는 채팅으로 주고받는다.
   기존 draft는 `import_draft.py`로 단락별 v0 파일로 나눈다. corpus-phrase-check 사용.
 
+  <details><summary>허브 예시 1 · 처음 열었을 때 (이전 버전·이전 라운드는 접힘)</summary>
+  <img src="docs/images/paper-sentence-loop_hub_closed.png" alt="paper-sentence-loop hub, collapsed" width="100%">
+  </details>
+  <details><summary>허브 예시 2 · 토글을 모두 펼쳤을 때 (이전 버전 · R1·R2 제안표 · 원고 전체 이어 읽기)</summary>
+  <img src="docs/images/paper-sentence-loop_hub_expanded.png" alt="paper-sentence-loop hub, expanded" width="100%">
+  </details>
+
+
 ### 데이터 분석 · figure — Data Analysis & Figures
 
 - **analysis-protocol** `skill` — 스펙트럼 peak-fitting/deconvolution 검증
