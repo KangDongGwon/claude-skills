@@ -94,6 +94,22 @@ Use a skill on its own, or let the agent automate it.
   <details><summary>Hub example 2 · all toggles expanded (earlier version · R1/R2 proposal tables · whole-manuscript read-through)</summary>
   <img src="docs/images/paper-sentence-loop_hub_expanded.png" alt="paper-sentence-loop hub, expanded" width="100%">
   </details>
+- **pdf-fetch-list** `skill` — Turns DOIs, citations or a reference list into
+  one HTML page grouped by publisher: one click per paper to the PDF (or to the
+  article page where the direct link is blocked, e.g. Elsevier), download marks,
+  DOI copy, "open next 5". Downloads what plain curl can get (Nature, Springer,
+  arXiv), flags cover/erratum DOIs, skips papers already in your catalog, then
+  matches the PDFs you downloaded by DOI/PII/title and files them as
+  `{DOI}.pdf`. Page in English or Korean. Publisher bot checks are never
+  bypassed. (curl, pymupdf)
+- **argument-lit** `skill` — Optional extension of pdf-fetch-list. While you
+  discuss an argument or manuscript with Claude, it spots claims without
+  literature support, lists them as evidence gaps (value, prior observation,
+  mechanism, method, counter-example), finds candidates (your catalog first,
+  then OpenAlex) and verifies every DOI against Crossref before opening the
+  fetch page with a "used for" note per paper. After you download, it reads the
+  PDFs and returns verdicts with verbatim quotes and pages. `find_refs.py`
+  (`search` / `verify`) also works on its own.
 
 
 ### Data Analysis & Figures

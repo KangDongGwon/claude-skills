@@ -82,6 +82,19 @@ Copy-Item agents\* "$HOME\.claude\agents\"
   <details><summary>허브 예시 2 · 토글을 모두 펼쳤을 때 (이전 버전 · R1·R2 제안표 · 원고 전체 이어 읽기)</summary>
   <img src="docs/images/paper-sentence-loop_hub_expanded.png" alt="paper-sentence-loop hub, expanded" width="100%">
   </details>
+- **pdf-fetch-list** `skill` — DOI·인용·참고문헌 목록을 출판사별로 묶은 HTML
+  한 페이지로 만든다. 논문마다 클릭 한 번으로 PDF(직링크가 막힌 Elsevier 등은
+  논문 페이지)로 가고, 받음 표시·DOI 복사·"안 받은 5편 한꺼번에 열기"가 있다.
+  curl로 받아지는 곳(Nature, Springer, arXiv)은 바로 받고, 표지·정정 DOI를
+  표시하고, 카탈로그에 이미 있는 논문은 뺀다. 사용자가 받은 PDF는 DOI·PII·제목으로
+  대조해 `{DOI}.pdf`로 정리한다. 화면은 영어/한국어 선택. 출판사의 자동 접근
+  확인은 우회하지 않는다. (curl, pymupdf)
+- **argument-lit** `skill` — pdf-fetch-list의 선택 확장판. Claude와 논지·원고를
+  논의하는 중에 문헌 근거가 비는 주장을 찾아 근거 빈 곳 표(수치·선행 관찰·기작·
+  방법 근거·반례)로 정리하고, 후보 논문을 찾아(내 카탈로그 먼저, 다음 OpenAlex)
+  모든 DOI를 Crossref로 확인한 뒤, 논문마다 "어디에 쓰나" 메모를 붙여 받을 목록
+  창을 연다. 받은 뒤에는 PDF를 읽고 원문 인용과 쪽 번호로 판정해 논의로 돌아온다.
+  `find_refs.py`(`search` / `verify`)는 단독으로도 쓸 수 있다.
 
 
 ### 데이터 분석 · figure — Data Analysis & Figures

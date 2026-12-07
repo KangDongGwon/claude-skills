@@ -1,0 +1,7 @@
+{
+  "_comment": "Copy to config.json. Every key is optional. Read by find_refs.py: catalog_json (optional JSON list of {title, doi, year, path} for papers you already have; same file as pdf-fetch-list's catalog_json) and contact_email (optional; sent to Crossref/OpenAlex/DataCite for steadier service, empty = nothing sent). Read by Claude, not by the script: pdf_fetch_list (folder of the pdf-fetch-list skill) and local_rules (optional markdown file with your own citation rules).",
+  "pdf_fetch_list": "~/.claude/skills/pdf-fetch-list",
+  "catalog_json": "~/papers/catalog.json",
+  "local_rules": "refs/local.md",
+  "contact_email": ""
+}

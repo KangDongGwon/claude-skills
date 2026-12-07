@@ -6,3 +6,6 @@ __pycache__/
 
 # local corpus config (paths are per-user)
 skills/corpus-phrase-check/config.json
+skills/pdf-fetch-list/config.json
+skills/argument-lit/config.json
+skills/argument-lit/refs/local.md

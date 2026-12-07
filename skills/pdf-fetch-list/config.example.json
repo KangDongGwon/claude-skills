@@ -1,0 +1,7 @@
+{
+  "_comment": "Copy to config.json. Every key is optional. downloads = where your browser saves files (default ~/Downloads). lang = page language, 'en' or 'ko'. catalog_json = optional JSON list of {title, doi, year, journal, path} for papers you already have; DOIs found there are left off the list, and `ingest` appends newly collected papers to it. contact_email = optional; sent to Crossref/DataCite for steadier service (leave empty to send nothing).",
+  "downloads": "~/Downloads",
+  "lang": "en",
+  "catalog_json": "~/papers/catalog.json",
+  "contact_email": ""
+}
