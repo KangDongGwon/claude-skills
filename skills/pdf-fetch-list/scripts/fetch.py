@@ -64,7 +64,7 @@ T = {
     lede='To download: <b>{ntodo}</b> papers (of {nall}; {nhave} already in your library and {ngot} collected are left out). '
          'Leave downloaded files in <span class="mono">{src}</span> with their original names. '
          'When you are done, tell Claude "downloaded" and it will match the files by DOI and move them into the folder below.',
-    how_items=['In Chrome, open <span class="mono">chrome://settings/content/pdfDocuments</span> and choose <b>Download PDFs</b> so PDFs save instead of opening in the viewer (Firefox: Settings → General → Applications → PDF → Save File). Switch it back afterwards.',
+    how_items=['In Chrome, go to <b>⋮ → Settings → Privacy and security → Site settings → Additional content settings → PDF documents</b> and choose <b>Download PDFs</b> so PDFs save instead of opening in the viewer (Firefox: Settings → General → Applications → PDF → Save File). Switch it back afterwards.',
                'Clicking the blue button (<b>Get PDF</b>; for Elsevier <b>Article page</b>) marks the row as downloaded. Marks are stored in this browser only.',
                '<b>Open next 5</b> needs pop-ups allowed for this file (pop-up icon at the right of the address bar).',
                'Downloading the same paper twice is fine; duplicates are detected when filing.'],
@@ -84,7 +84,7 @@ T = {
     lede='받을 논문은 <b>{ntodo}편</b>이다. 전체 {nall}편 중 이미 가진 {nhave}편과 이번에 모은 {ngot}편은 뺐다. '
          '받은 파일은 이름을 바꾸지 말고 <span class="mono">{src}</span>에 그대로 두면 된다. '
          '다 받은 뒤 Claude에게 "받았어"라고 하면 DOI로 대조해 아래 폴더로 정리한다.',
-    how_items=['Chrome 주소창에 <span class="mono">chrome://settings/content/pdfDocuments</span>를 넣고 <b>PDF 다운로드</b>를 고르면 PDF가 뷰어로 열리지 않고 바로 저장된다(Firefox: 설정 → 일반 → 프로그램 → PDF → 파일 저장). 끝난 뒤 원래대로 돌린다.',
+    how_items=['Chrome 오른쪽 위 <b>⋮ → 설정 → 개인정보 보호 및 보안 → 사이트 설정 → 추가 콘텐츠 설정 → PDF 문서</b>에서 <b>PDF 다운로드</b>를 고르면 PDF가 뷰어로 열리지 않고 바로 저장된다(Firefox: 설정 → 일반 → 프로그램 → PDF → 파일 저장). 끝난 뒤 원래대로 돌린다.',
                '파란 버튼(<b>PDF 받기</b>, Elsevier는 <b>논문 페이지</b>)을 누르면 그 줄이 받음으로 표시된다. 표시는 이 브라우저에만 저장된다.',
                '<b>안 받은 5편 한꺼번에 열기</b>는 팝업 허용이 필요하다. 주소창 오른쪽의 팝업 차단 표시에서 이 파일을 허용한다.',
                '같은 논문을 두 번 받아도 된다. 정리할 때 사본으로 걸러 낸다.'],

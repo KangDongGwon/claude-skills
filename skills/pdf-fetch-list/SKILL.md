@@ -36,7 +36,7 @@ python fetch.py list --name "<topic>" <inputs...> [--cite-file cites.txt] [--not
 - Running again with the same `--name`, also on a later day, continues the newest `papers_*_<topic>` folder: existing items, their download marks and the creation time stay, and new DOIs are added. To remove an item, edit fetch_state.json.
 - Metadata comes from Crossref, or from DataCite for arXiv/Zenodo DOIs. Paths under the home folder are shown as `~/…` on the page.
 
-Then tell the user the counts (to download, already in library, collected automatically) and what is left per publisher, and open `fetch_list.html` once. Mention the Chrome setting (`chrome://settings/content/pdfDocuments` → Download PDFs) in one line; it is also at the top of the page.
+Then tell the user the counts (to download, already in library, collected automatically) and what is left per publisher, and open `fetch_list.html` once. Mention the Chrome setting (⋮ → Settings → Privacy and security → Site settings → Additional content settings → PDF documents → Download PDFs) in one line; it is also at the top of the page.
 
 Check the output for **"RETRACTED"** and **"correction/retraction notice"** lines (from Crossref's retraction data, including Retraction Watch): tell the user before they download, and do not cite a retracted paper as support. For a notice, the line gives the DOI of the paper itself.
 
