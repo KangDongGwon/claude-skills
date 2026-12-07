@@ -89,6 +89,13 @@ Copy-Item agents\* "$HOME\.claude\agents\"
   표시하고, 카탈로그에 이미 있는 논문은 뺀다. 사용자가 받은 PDF는 DOI·PII·제목으로
   대조해 `{DOI}.pdf`로 정리한다. 화면은 영어/한국어 선택. 출판사의 자동 접근
   확인은 우회하지 않는다. (curl, pymupdf)
+
+  <details><summary>받을 목록 예시 · 한국어 화면 (6편 중 3편 받음 표시, 항목은 가짜)</summary>
+  <img src="docs/images/pdf-fetch-list_example_ko.png" alt="pdf-fetch-list example, Korean" width="100%">
+  </details>
+  <details><summary>Fetch list example · English (3 of 6 marked as downloaded, placeholder entries)</summary>
+  <img src="docs/images/pdf-fetch-list_example_en.png" alt="pdf-fetch-list example, English" width="100%">
+  </details>
 - **argument-lit** `skill` — pdf-fetch-list의 선택 확장판. Claude와 논지·원고를
   논의하는 중에 문헌 근거가 비는 주장을 찾아 근거 빈 곳 표(수치·선행 관찰·기작·
   방법 근거·반례)로 정리하고, 후보 논문을 찾아(내 카탈로그 먼저, 다음 OpenAlex)
